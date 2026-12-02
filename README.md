@@ -1,49 +1,54 @@
-# Hi, I'm Hein Min Htet (Raven)
+# Hi, I'm Hein Min Htet (Raven) 👋
 
-**Full-Stack Software Engineer (Next.js • TypeScript • Laravel • PostgreSQL • AWS)**  
-Mandalay, Myanmar • Open to Remote Worldwide (UTC+6:30 • Async-Ready)
+**Full-Stack Software Engineer — Next.js • TypeScript • Laravel • PostgreSQL • AWS**  
+Mandalay, Myanmar (`UTC+6:30`) • Open to **Junior / Mid-Level Remote Roles (Worldwide / APAC / Async)**
 
-[Email](mailto:ravendevhub@gmail.com) • [LinkedIn](https://linkedin.com/in/heinminhtet-network) • [GitHub](https://github.com/ravendevhub)
+[![Email](https://img.shields.io/badge/Email-ravendevhub%40gmail.com-blue?style=flat-square)](mailto:ravendevhub@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-heinminhtet--network-0A66C2?style=flat-square)](https://linkedin.com/in/heinminhtet-network)
+[![GitHub](https://img.shields.io/badge/GitHub-ravendevhub-181717?style=flat-square)](https://github.com/ravendevhub)
 
 ---
 
 ## About Me
 
-Full-Stack Software Engineer with an enterprise networking and infrastructure background (**CCNA, MTCNA, Ruijie RCNA**). I design, ship, and maintain production web applications, high-conversion e-commerce platforms, and multi-tenant SaaS systems.
+I'm a product-focused Full-Stack Engineer who builds fast, reliable web apps and multi-tenant SaaS platforms — backed by 2+ years of enterprise networking and server security experience (**CCNA, MTCNA, Ruijie RCNA**).
 
-- **Full-Stack & SaaS Engineering (Late 2024 – Present):** Shipped **8+ production web applications** using Next.js 15, React 19, TypeScript, Vite, Laravel 11, and Neon PostgreSQL — consistently delivering **<800ms page loads** and **98+ Lighthouse scores**.
-- **Enterprise Networking & Infrastructure (2022 – 2024):** Engineered physical and virtual network architectures, routing/switching, VLAN segmentation, and security deployments for **FDB Bank** and **Wall Street English**.
-- **Open-Source Contributions:** Active contributor to issue resolution, API validation, automation scripts, and backend data integrity.
-
----
-
-## Selected Commercial Production Work
-
-| Project | Role & Impact | Core Stack |
-| :--- | :--- | :--- |
-| **KHAM Ready To Wear** — *Luxury & Ethnic Fashion E-Commerce* | Built sub-200ms serverless REST APIs, rolling cryptographic client tokens for anti-bot/anti-scraping protection, rate limiting, and real-time ImageKit WebP optimization. | React 19, TypeScript, Vite, Tailwind CSS v4, shadcn/ui, Vercel Serverless, Neon PostgreSQL, Cloudflare |
-| **WeSmartPOS** — *Multi-Tenant POS & Cloud ERP SaaS* | Architected multi-tenant data isolation, real-time cashier billing, inventory & automated receipt workflows, and AWS EC2 GitHub Actions CI/CD. | Laravel 11, PHP, Livewire, Alpine.js, Tailwind CSS, MySQL (Docker), AWS EC2 |
-| **DD Production** — *Video Production Agency Platform* | Delivered a **99 Lighthouse performance** agency site with 60fps smooth scrolling and streamlined client booking workflows. | Next.js 15, React 19, Tailwind CSS v4, GSAP ScrollTrigger, Lenis |
-| **Meet2Connect** — *B2B Networking & Matchmaking* | Achieved **sub-100ms API response times**, custom JWT/RBAC security, and dynamic real-time matchmaking filters. | TanStack Start, React, TypeScript, Express, MySQL2, TanStack Query, Framer Motion |
-| **Cover Up Myanmar** — *High-Traffic E-Commerce* | Reduced checkout abandonment by **25%** via Prisma state management and Cloudinary CDN optimization. | Next.js App Router, TypeScript, Neon PostgreSQL, Prisma, NextAuth, Cloudinary |
-| **Lay Ywa Coffee** — *Specialty Coffee E-Commerce* | Improved mobile checkout conversion speed by **35%** through edge-accelerated Next.js architecture. | Next.js App Router, TypeScript, Neon PostgreSQL, Prisma, shadcn/ui, Vercel Edge |
-| **Sue Global Realty** — *International Property Portal* | Built interactive Leaflet map geocoding, dynamic ROI rental projections, and automated CRM lead routing. | React, TypeScript, Leaflet, TanStack Query, Express, MySQL2, Recharts, GSAP |
-| **Smile Plastic Surgery** — *Healthcare Clinic Platform* | Built aesthetic & healthcare clinic platform with an end-to-end online consultation booking workflow. | Full-Stack Web Platform |
+- **Commercial & SaaS Full-Stack Builds (Late 2024 – Present):** Shipped 8+ production web apps across e-commerce, POS/ERP, B2B matchmaking, and real estate using **Next.js 15/16, React 19, TypeScript, Laravel 11–13, and PostgreSQL/MySQL**.
+- **Enterprise Network & Infrastructure (2022 – 2024):** Designed and secured enterprise routing, VLAN segmentation, and server hardening at **FDB Bank** and **Wall Street English**.
+- **How I Work Remotely:** Async-first written communication, clean PRs, automated CI/CD, and comfortable collaborating across APAC, EU, and US time zones.
 
 ---
 
-## Technical Stack
+## Featured Public Repositories & Live Work
 
-- **Frontend:** Next.js 15, React 19, TypeScript, Vite, TanStack Start / Router / Query, Tailwind CSS v4, Radix UI (shadcn/ui), GSAP, Framer Motion
-- **Backend & APIs:** Laravel 11, PHP, Livewire, Node.js, Express, Fastify, Python, RESTful APIs, JWT/RBAC, Multi-Tenant SaaS
-- **Databases & Cloud:** Neon Serverless PostgreSQL, MySQL, Prisma ORM, AWS EC2, Vercel Edge, Docker, GitHub Actions CI/CD, Cloudflare, Linux
-- **Enterprise Networking:** Cisco CCNA, MikroTik MTCNA, Ruijie RCNA, Multi-Vendor Routing & Switching, VLAN Segmentation, VoIP
+| Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Mini SaaS POS** | Multi-tenant cloud POS, inventory, and billing SaaS | Next.js 16, React 19, TypeScript, Supabase, Tailwind v4 | [Repo](https://github.com/ravendevhub/mini-saas-pos) • [Live Demo](https://minisasspos.vercel.app) |
+| **Enterprise CRM** | Multi-tenant CRM with Filament admin, Kanban pipeline, PDF quotes & Sanctum API | Laravel 13, PHP, PostgreSQL, Filament | [Repo](https://github.com/ravendevhub/crm) |
+| **LendLoop** | Neighborhood tool-lending board with RBAC & HMAC-secured n8n automation | Next.js, TypeScript, Clerk, Convex | [Repo](https://github.com/ravendevhub/lendloop) |
+| **Mermail Settlement Skill** | Autonomous invoice auditing & USDC settlement AI agent skill | TypeScript, MCP SDK | [Repo](https://github.com/ravendevhub/mermail-invoice-settlement-skill) |
+| **Chain-Love (OSS)** | Open-source data validation, schema normalization & PR contributions | Python, Data Integrity | [PRs](https://github.com/pulls?q=is%3Apr+author%3Aravendevhub) |
+
+### Selected Commercial Deliverables
+- **KHAM Ready To Wear:** React 19, TypeScript, Vite, Vercel Serverless, Neon PostgreSQL, Cloudflare — sub-200ms APIs, rolling anti-bot tokens, ImageKit WebP optimization.
+- **WeSmartPOS:** Laravel 11, Livewire, Alpine.js, MySQL (Docker), AWS EC2 + GitHub Actions CI/CD — multi-tenant POS & ERP SaaS.
+- **Cover Up Myanmar & Lay Ywa Coffee:** Next.js App Router, TypeScript, Prisma, Neon PostgreSQL, NextAuth, Vercel Edge — 25% lower checkout abandonment & 35% faster mobile checkout.
+- **Meet2Connect & Sue Global Realty:** TanStack Start/Router/Query, React, TypeScript, Express, MySQL2, Leaflet, Recharts — sub-100ms APIs & interactive property geocoding.
 
 ---
 
-## Let's Work Together
+## Core Tech Stack
 
-Available for **Full-Time Remote Software Engineering roles**, **Startup Engineering**, and **Freelance / Contract Builds** (Next.js, TypeScript, Laravel, POS & E-Commerce).
+- **Frontend:** Next.js 15/16, React 19, TypeScript, Vite, TanStack Start / Router / Query, Tailwind CSS v4, shadcn/ui, Framer Motion, GSAP
+- **Backend & APIs:** Laravel 11–13, PHP, Livewire, Node.js, Express, Fastify, Python, REST APIs, JWT/RBAC, Multi-Tenant SaaS
+- **Database & DevOps:** PostgreSQL (Neon, Supabase), MySQL, Prisma ORM, Docker, AWS EC2, Vercel Edge, GitHub Actions CI/CD, Cloudflare, Linux
+- **Networking & Security:** Cisco CCNA, MikroTik MTCNA, Ruijie RCNA, VLAN Segmentation, Server Hardening
 
-- **Email:** [ravendevhub@gmail.com](mailto:ravendevhub@gmail.com)
-- **LinkedIn:** [linkedin.com/in/heinminhtet-network](https://linkedin.com/in/heinminhtet-network)
+---
+
+## Open to Work
+
+Looking for **Junior to Mid-Level Full-Stack Engineer**, **Product Engineer**, or **Laravel + React/Next.js Developer** remote opportunities (Full-time via EOR/B2B contractor or long-term contract).
+
+- 📧 **Email:** [ravendevhub@gmail.com](mailto:ravendevhub@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/heinminhtet-network](https://linkedin.com/in/heinminhtet-network)
